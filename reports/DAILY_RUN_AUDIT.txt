@@ -1,5 +1,5 @@
 Harris County Foreclosure Tracker Audit Log
-Execution Date: 2026-12-11
-Total Notices Active: 0
-New Filings Discovered Today: 0
-Existing Filings Deduplicated: 0
+Execution Date: 2026-12-12
+Total Notices Active: 108
+New Filings Discovered Today: 22
+Existing Filings Deduplicated: 86
