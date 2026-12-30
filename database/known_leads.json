@@ -648,5 +648,15 @@
     "discovered": "2026-12-22",
     "sale_date": "2027/2",
     "file_date": "12/22/2026"
+  },
+  "FRCL-2026-9862": {
+    "discovered": "2026-12-30",
+    "sale_date": "04/06/2027",
+    "file_date": "12/29/2026"
+  },
+  "1\n2\n3\n4\n5": {
+    "discovered": "2026-12-30",
+    "sale_date": "2027/3",
+    "file_date": "12/30/2026"
   }
 }
